@@ -6,7 +6,7 @@ Programme en langage C de gestion des commandes d'une boutique en ligne : catalo
 
 ShopFlow est un mini-projet réalisé en trinôme dans le cadre du module XTI101 (EFREI Paris). Il simule le back-office d'une boutique de commerce en ligne, où on y gère le catalogue, les clients et leurs commandes, puis on consulte des statistiques (chiffre d'affaires, meilleures ventes, meilleurs clients).
 
-Le nombre de produits, de clients et de lignes par commande n'est pas connu à l'avance. Toutes les collections sont donc **allouées, redimensionnées et libérées dynamiquement** (`malloc`, `realloc`, `free`), et les données vivent **en mémoire uniquement** (aucune sauvegarde sur fichier). Un jeu de données de démonstration est chargé au démarrage.
+Le nombre de produits, de clients et de lignes par commande n'est pas connu à l'avance. Toutes les collections sont donc allouées, redimensionnées et libérées dynamiquement (malloc, realloc, free), et les données vivent en mémoire uniquement (aucune sauvegarde sur fichier). Un jeu de données de démonstration (initialisation) est chargé au démarrage.
 
 ### Fonctionnalités
 
@@ -38,7 +38,7 @@ Le nombre de produits, de clients et de lignes par commande n'est pas connu à l
 
 ## Compilation et exécution
 
-Compilation avec `gcc`, sans erreur ni avertissement :
+Compilation avec 'gcc', sans erreur ni avertissement :
 
 gcc -Wall -Wextra -o shopflow main.c produit.c client.c commande.c statistique.c utils.c initialisation.c
 ./shopflow
@@ -49,9 +49,9 @@ valgrind --leak-check=full ./shopflow
 
 ## Données de démonstration
 
-Au lancement, `initialisation.c` charge un jeu de données en mémoire : 8 produits répartis en plusieurs catégories (dont 2 en alerte de stock), 5 clients et 6 commandes couvrant les 4 statuts. Il est possible d'ajouter des données manuellement pendant l'utilisation.
+Au lancement, 'initialisation.c' charge un jeu de données en mémoire : 8 produits répartis en plusieurs catégories (dont 2 en alerte de stock), 5 clients et 6 commandes couvrant les 4 statuts. Il est possible d'ajouter des données manuellement pendant l'utilisation.
 
-## Contraintes techniques
+## Contraintes techniques 
 
 - Langage C uniquement 
 - Travail en mémoire uniquement, sans persistance
