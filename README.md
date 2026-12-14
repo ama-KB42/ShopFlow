@@ -25,20 +25,20 @@ Le nombre de produits, de clients et de lignes par commande n'est pas connu à l
 
 **Commandes**
 - Créer une commande avec N lignes, avec contrôle du stock disponible
-- Ajouter ou supprimer une ligne (uniquement au statut `EN_COURS`)
-- Changer le statut : `EN_COURS` → `EXPEDIEE` → `LIVREE`
-- Annuler une commande (statut `ANNULEE`), avec réintégration du stock
+- Ajouter ou supprimer une ligne (uniquement pour les statuts 'EN_COURS')
+- Changer le statut ('EN_COURS' → `EXPEDIEE' → 'LIVREE')
+- Annuler une commande ('ANNULEE'), avec réintégration du stock
 - Afficher le détail d'une commande : lignes, remise, TVA, frais de port, total TTC
 
 **Statistiques**
 - Chiffre d'affaires HT et TTC, par période (mois, année)
-- Palmarès produits : top 5 par quantité vendue
-- Palmarès clients : classement par chiffre d'affaires
-- Alertes de stock : produits dont le stock est inférieur ou égal au seuil
+- Palmarès produits : top 5 par quantité vendue 
+- Palmarès clients : classement par chiffre d'affaires 
+- Alertes de stock : produits dont le stock est inférieur ou égal au seuil 
 
 ## Compilation et exécution
 
-Compilation avec 'gcc', sans erreur ni avertissement :
+Compilation avec gcc :
 
 gcc -Wall -Wextra -o shopflow main.c produit.c client.c commande.c statistique.c utils.c initialisation.c
 ./shopflow
